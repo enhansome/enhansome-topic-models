@@ -15,11 +15,11 @@
             "id": 843222,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-27T14:06:19Z",
-            "open_issues": 2171,
+            "last_commit": "2026-11-28T17:22:44Z",
+            "open_issues": 2174,
             "owner": "scikit-learn",
             "repo": "scikit-learn",
-            "stars": 68341,
+            "stars": 68351,
             "topics": [
               "data-analysis",
               "data-science",
@@ -542,7 +542,7 @@
                 "open_issues": 522,
                 "owner": "apple",
                 "repo": "turicreate",
-                "stars": 11152,
+                "stars": 11151,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -1167,7 +1167,7 @@
                     "open_issues": 142,
                     "owner": "Angel-ML",
                     "repo": "angel",
-                    "stars": 6795,
+                    "stars": 6796,
                     "topics": [
                       "high-dimensional",
                       "machine-learning",
@@ -2239,7 +2239,7 @@
                 "open_issues": 2,
                 "owner": "yao8839836",
                 "repo": "PTM",
-                "stars": 98,
+                "stars": 99,
                 "topics": [
                   "herbs",
                   "knowledge",
@@ -3514,7 +3514,7 @@
                 "open_issues": 2,
                 "owner": "yao8839836",
                 "repo": "PTM",
-                "stars": 98,
+                "stars": 99,
                 "topics": [
                   "herbs",
                   "knowledge",
@@ -3653,7 +3653,7 @@
                 "open_issues": 483,
                 "owner": "MaartenGr",
                 "repo": "BERTopic",
-                "stars": 7983,
+                "stars": 7982,
                 "topics": [
                   "bert",
                   "ldavis",
@@ -4199,11 +4199,11 @@
             "id": 57377821,
             "language": "Julia",
             "license": "MIT",
-            "last_commit": "2026-11-24T10:28:11Z",
-            "open_issues": 26,
+            "last_commit": "2026-11-28T09:24:43Z",
+            "open_issues": 25,
             "owner": "TuringLang",
             "repo": "Turing.jl",
-            "stars": 2261,
+            "stars": 2260,
             "topics": [
               "artificial-intelligence",
               "bayesian-inference",
@@ -4266,7 +4266,7 @@
             "open_issues": 77,
             "owner": "google",
             "repo": "edward2",
-            "stars": 716,
+            "stars": 717,
             "topics": [
               "bayesian-methods",
               "data-science",
@@ -5102,7 +5102,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74926,
+            "stars": 74930,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:46.616Z"
@@ -5120,10 +5120,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-27T07:24:12Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "academic",
             "repo": "awesome-datascience",
-            "stars": 30377,
+            "stars": 30379,
             "topics": [
               "analytics",
               "awesome-list",
@@ -5155,7 +5155,7 @@
             "open_issues": 28,
             "owner": "krzjoa",
             "repo": "awesome-python-data-science",
-            "stars": 3661,
+            "stars": 3663,
             "topics": [
               "awesome",
               "awesome-list",
@@ -5177,7 +5177,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:08:12.689Z",
+    "last_updated": "2026-11-28T17:43:57.886Z",
     "original_repository_info": {
       "archived": false,
       "description": "✨ Awesome - A curated list of amazing Topic Models (implementations, libraries, and resources)",
