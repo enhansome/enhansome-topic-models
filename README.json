@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-28T17:22:44Z",
-            "open_issues": 2174,
+            "open_issues": 2177,
             "owner": "scikit-learn",
             "repo": "scikit-learn",
-            "stars": 68351,
+            "stars": 68380,
             "topics": [
               "data-analysis",
               "data-science",
@@ -43,10 +43,10 @@
             "language": "Python",
             "license": "LGPL-2.1",
             "last_commit": "2025-11-01T12:01:39Z",
-            "open_issues": 457,
+            "open_issues": 458,
             "owner": "piskvorky",
             "repo": "gensim",
-            "stars": 16520,
+            "stars": 16519,
             "topics": [
               "data-mining",
               "data-science",
@@ -104,7 +104,7 @@
             "open_issues": 66,
             "owner": "BIDData",
             "repo": "BIDMach",
-            "stars": 916,
+            "stars": 917,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:46.616Z"
@@ -246,7 +246,7 @@
             "open_issues": 0,
             "owner": "WZBSocialScienceCenter",
             "repo": "tmtoolkit",
-            "stars": 190,
+            "stars": 191,
             "topics": [
               "evaluation",
               "nlp",
@@ -444,7 +444,7 @@
                 "open_issues": 66,
                 "owner": "BIDData",
                 "repo": "BIDMach",
-                "stars": 916,
+                "stars": 917,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:46.616Z"
@@ -514,7 +514,7 @@
                 "open_issues": 66,
                 "owner": "BIDData",
                 "repo": "BIDMach",
-                "stars": 916,
+                "stars": 917,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:46.616Z"
@@ -542,7 +542,7 @@
                 "open_issues": 522,
                 "owner": "apple",
                 "repo": "turicreate",
-                "stars": 11151,
+                "stars": 11153,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -567,7 +567,7 @@
                 "open_issues": 0,
                 "owner": "VowpalWabbit",
                 "repo": "vowpal_wabbit",
-                "stars": 8746,
+                "stars": 8748,
                 "topics": [
                   "active-learning",
                   "c-plus-plus",
@@ -762,7 +762,7 @@
                 "open_issues": 5,
                 "owner": "mimno",
                 "repo": "jsLDA",
-                "stars": 187,
+                "stars": 188,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:58:46.616Z"
@@ -1246,7 +1246,7 @@
                     "open_issues": 45,
                     "owner": "microsoft",
                     "repo": "LightLDA",
-                    "stars": 845,
+                    "stars": 846,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:58:46.616Z"
@@ -1400,7 +1400,7 @@
                     "open_issues": 66,
                     "owner": "BIDData",
                     "repo": "BIDMach",
-                    "stars": 916,
+                    "stars": 917,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:58:46.616Z"
@@ -1421,7 +1421,7 @@
                     "open_issues": 66,
                     "owner": "BIDData",
                     "repo": "BIDMach",
-                    "stars": 916,
+                    "stars": 917,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:58:46.616Z"
@@ -3653,7 +3653,7 @@
                 "open_issues": 483,
                 "owner": "MaartenGr",
                 "repo": "BERTopic",
-                "stars": 7982,
+                "stars": 7983,
                 "topics": [
                   "bert",
                   "ldavis",
@@ -4055,7 +4055,7 @@
             "open_issues": 513,
             "owner": "pymc-devs",
             "repo": "pymc",
-            "stars": 9855,
+            "stars": 9856,
             "topics": [
               "bayesian-inference",
               "mcmc",
@@ -4084,7 +4084,7 @@
             "open_issues": 327,
             "owner": "pyro-ppl",
             "repo": "pyro",
-            "stars": 9082,
+            "stars": 9083,
             "topics": [
               "bayesian",
               "bayesian-inference",
@@ -4145,7 +4145,7 @@
             "open_issues": 742,
             "owner": "tensorflow",
             "repo": "probability",
-            "stars": 4446,
+            "stars": 4448,
             "topics": [
               "bayesian-methods",
               "data-science",
@@ -4172,7 +4172,7 @@
             "language": "C++",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-20T07:12:28Z",
-            "open_issues": 158,
+            "open_issues": 159,
             "owner": "stan-dev",
             "repo": "stan",
             "stars": 2789,
@@ -4199,11 +4199,11 @@
             "id": 57377821,
             "language": "Julia",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:24:43Z",
+            "last_commit": "2026-11-29T03:31:02Z",
             "open_issues": 25,
             "owner": "TuringLang",
             "repo": "Turing.jl",
-            "stars": 2260,
+            "stars": 2263,
             "topics": [
               "artificial-intelligence",
               "bayesian-inference",
@@ -4413,7 +4413,7 @@
             "open_issues": 2,
             "owner": "blei-lab",
             "repo": "ctr",
-            "stars": 146,
+            "stars": 147,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:46.616Z"
@@ -5102,7 +5102,7 @@
             "open_issues": 41,
             "owner": "josephmisiti",
             "repo": "awesome-machine-learning",
-            "stars": 74930,
+            "stars": 74939,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:46.616Z"
@@ -5123,7 +5123,7 @@
             "open_issues": 1,
             "owner": "academic",
             "repo": "awesome-datascience",
-            "stars": 30379,
+            "stars": 30382,
             "topics": [
               "analytics",
               "awesome-list",
@@ -5152,7 +5152,7 @@
             "language": null,
             "license": "CC-BY-4.0",
             "last_commit": "2026-04-13T07:15:05Z",
-            "open_issues": 28,
+            "open_issues": 29,
             "owner": "krzjoa",
             "repo": "awesome-python-data-science",
             "stars": 3663,
@@ -5177,7 +5177,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:43:57.886Z",
+    "last_updated": "2026-11-29T18:08:13.229Z",
     "original_repository_info": {
       "archived": false,
       "description": "✨ Awesome - A curated list of amazing Topic Models (implementations, libraries, and resources)",
